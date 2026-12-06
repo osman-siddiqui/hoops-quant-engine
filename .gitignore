@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Env & Secrets
+.env
+oauth2.json
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+
+.yahoo_tokens.json
+.DS_Store
+*.db
+*.sqlite3
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+oauth2.json
